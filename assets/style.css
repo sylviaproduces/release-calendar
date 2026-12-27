@@ -17,7 +17,8 @@ button{cursor:pointer}button:hover{border-color:var(--accent)}
 .rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(170px,200px);gap:12px;overflow-x:auto;padding-bottom:10px}
 .card{position:relative;text-align:left;padding:0;overflow:hidden;display:flex;flex-direction:column;background:var(--panel)}
 .art{aspect-ratio:2/3;width:100%;object-fit:cover;display:grid;place-items:center;padding:14px;text-align:center;font:700 19px/1.25 Georgia,serif;background:linear-gradient(160deg,var(--c),#15121b)}
-.rail .art{aspect-ratio:4/5}
+.rail .art{aspect-ratio:2/3}
+img.art{padding:0;display:block}
 .meta{padding:10px 12px;font-size:13px;color:var(--dim);display:block}
 .meta b{display:block;color:var(--text);font-size:14px}
 .flag{position:absolute;top:8px;left:8px;background:var(--gold);color:#1b1400;font-size:11px;font-weight:700;border-radius:6px;padding:2px 7px}

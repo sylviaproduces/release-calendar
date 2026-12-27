@@ -79,18 +79,28 @@ def norm(s):
     return re.sub(r"[^a-z0-9]", "", s)
 
 
-def pick_match(results, name, year):
-    """Exact title matches only, so a wrong trailer is less likely than none."""
+def year_of(hit):
+    released = (hit.get("release_date") or hit.get("first_air_date") or "")[:4]
+    return int(released) if released else None
+
+
+def pick_match(results, name, year, season=None, documentary=False):
+    """Exact titles only, and prefer no match to a wrong one."""
     exact = [x for x in results if norm(x.get("title") or x.get("name") or "") == norm(name)]
+    if documentary:
+        exact = [x for x in exact if 99 in x.get("genre_ids", [])]  # 99 = Documentary
     if not exact:
         return None
-
-    def score(x):
-        released = (x.get("release_date") or x.get("first_air_date") or "")[:4]
-        recent = bool(year and released and abs(int(released) - year) <= 1)
-        return (recent, x.get("popularity", 0))
-
-    return max(exact, key=score)
+    if season:
+        # Season 3 in 2027 should have started around 2025 (tells a reboot from the original).
+        start = year - season + 1
+        return min(exact, key=lambda x: (abs((year_of(x) or year) - start), -x.get("popularity", 0)))
+    recent = [x for x in exact if year_of(x) is None or abs(year_of(x) - year) <= 1]
+    if recent:
+        return max(recent, key=lambda x: x.get("popularity", 0))
+    # An older title is only believable as a catalog addition if it is well known.
+    known = max(exact, key=lambda x: x.get("vote_count", 0))
+    return known if known.get("vote_count", 0) >= 500 else None
 
 
 def best_video(videos):
@@ -113,10 +123,10 @@ def tmdb_lookup(release, key):
 
     name, season = clean_title(release["title"])
     kinds = ["tv"] if release["type"] == "TV Series" else ["movie"] if release["type"] == "Movie" else ["movie", "tv"]
-    # A catalog title on a streamer can be decades old, so only theatrical dates hint at the year.
-    year = int(release["date"][:4]) if "Theaters" in release["platforms"] else None
+    year = int(release["date"][:4])
+    documentary = release["type"] == "Documentary"
     for kind in kinds:
-        hit = pick_match(get(f"/search/{kind}", query=name).get("results", []), name, year)
+        hit = pick_match(get(f"/search/{kind}", query=name).get("results", []), name, year, season, documentary)
         if not hit:
             continue
         videos = []
@@ -127,7 +137,9 @@ def tmdb_lookup(release, key):
                 if err.code != 404:
                     raise
         video = best_video(videos) or best_video(get(f"/{kind}/{hit['id']}/videos").get("results", []))
-        return {"trailer": video, "overview": hit.get("overview") or None, "popularity": hit.get("popularity", 0),
+        older = not season and (year_of(hit) or year) < year - 1
+        # Old catalog titles are not auto-flagged as big releases.
+        return {"trailer": video, "overview": hit.get("overview") or None, "popularity": 0 if older else hit.get("popularity", 0),
                 "poster": f"https://image.tmdb.org/t/p/w342{hit['poster_path']}" if hit.get("poster_path") else None}
     return {}
 
@@ -136,7 +148,7 @@ def enrich(releases, key, cache, today):
     for r in releases:
         if re.search("catalog additions", r["title"], re.I):
             continue
-        cache_key = f"{r['title']}|{r['type']}"
+        cache_key = f"{r['title']}|{r['type']}|{r['date'][:4]}"
         found = cache.get(cache_key)
         # Retry anything still missing a trailer: they are often published close to release.
         if key and (found is None or (not found.get("trailer") and r["date"] >= today)):

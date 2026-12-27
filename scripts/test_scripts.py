@@ -25,6 +25,15 @@ class Tests(unittest.TestCase):
                 {"title": "Baywatch", "release_date": "2027-01-07", "popularity": 5}]
         self.assertEqual(sync.pick_match(hits, "Baywatch", 2027)["popularity"], 5)
 
+    def test_wrong_matches_are_rejected(self):
+        crime = [{"title": "The Trust", "release_date": "2016-05-13", "genre_ids": [80], "vote_count": 900}]
+        self.assertIsNone(sync.pick_match(crime, "The Trust", 2026, documentary=True))
+        obscure = [{"title": "Faceless", "release_date": "1988-01-01", "vote_count": 40}]
+        self.assertIsNone(sync.pick_match(obscure, "Faceless", 2027))
+        shows = [{"name": "Matlock", "first_air_date": "1986-09-20", "popularity": 90},
+                 {"name": "Matlock", "first_air_date": "2024-09-22", "popularity": 50}]
+        self.assertEqual(sync.pick_match(shows, "Matlock", 2027, season=3)["popularity"], 50)
+
     def test_dedupe(self):
         r = sync.to_release(page())
         self.assertEqual(len(sync.dedupe([r, dict(r)])), 1)
