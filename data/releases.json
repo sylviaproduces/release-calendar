@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-27T06:31:47Z",
+"updatedAt": "2026-12-27T06:37:00Z",
 "releases": [
 {
 "id": "d121a28abe51",
@@ -47,10 +47,10 @@
 "genres": [
 "Reality"
 ],
-"featured": true,
+"featured": false,
 "trailer": null,
-"poster": "https://image.tmdb.org/t/p/w342/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
-"overview": "The competition sees celebrities perform choreographed dance routines which are judged by a panel of renowned ballroom experts and voted on by viewers. Enjoy sizzling salsas, sambas and spray-tans as they vie for the coveted Mirrorball Trophy."
+"poster": "https://image.tmdb.org/t/p/w342/c1PxmoXSv5KmtrY3p5It6ngG7X7.jpg",
+"overview": "Celebrities and their professional dance partners strut their stuff on the dancefloor. Each week, one couple is voted off by the public and a panel of judges. And so it goes week after week until just one star remains."
 },
 {
 "id": "d8f4865beffa",
@@ -186,7 +186,7 @@
 "genres": [
 "Thriller"
 ],
-"featured": false,
+"featured": true,
 "trailer": "https://www.youtube.com/watch?v=Vhwp06fwk6k",
 "poster": "https://image.tmdb.org/t/p/w342/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
 "overview": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets."
@@ -239,9 +239,9 @@
 "Documentary"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=LO3UrX1LIPE",
-"poster": "https://image.tmdb.org/t/p/w342/sCwts8VoLeFRJgTWFh7ByqGP05m.jpg",
-"overview": "For 30 years, Angie Martinez kept an unreleased Tupac Shakur interview she recorded months before his death. Now she's finally sharing it with the world."
+"trailer": null,
+"poster": null,
+"overview": null
 },
 {
 "id": "f0bf07b18fda",
@@ -490,9 +490,9 @@
 "Drama"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=BsgHLG0Z56M",
-"poster": "https://image.tmdb.org/t/p/w342/99ld1qIW343tT9RTjmlQ5CJubsa.jpg",
-"overview": "Marilyn \"Madam\" DeVille is at the top of her game in the Atlanta nightclub industry, and she won't let anyone or anything stand her in way as she rules a crew of male exotic dancers."
+"trailer": null,
+"poster": null,
+"overview": null
 },
 {
 "id": "e649b4845088",
@@ -661,8 +661,8 @@
 ],
 "featured": false,
 "trailer": null,
-"poster": "https://image.tmdb.org/t/p/w342/gW5npq65S7zAM9430ARv9J0aZvD.jpg",
-"overview": "Christmas In Rockefeller Center is an annual one-hour Christmas special airing live on NBC. It features the biggest stars, TV personalities and musical guests as they join the celebration to watch as 30,000 lights bring the world's most famous Christmas tree to life. "
+"poster": null,
+"overview": null
 },
 {
 "id": "e4fd8caa80e0",
@@ -759,8 +759,8 @@
 "genres": [],
 "featured": false,
 "trailer": null,
-"poster": "https://image.tmdb.org/t/p/w342/7kBeG8gnFZvS4HdlroL1qjdYUIY.jpg",
-"overview": "Pro athletes in disguise! Eli Manning enlists superstar athletes to fool unsuspecting fans & teammates in this hilarious documentary prank series."
+"poster": null,
+"overview": null
 },
 {
 "id": "db1ab1f95690",
@@ -1767,9 +1767,9 @@
 "Documentary"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=h-SvdK88-mQ",
-"poster": "https://image.tmdb.org/t/p/w342/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
-"overview": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake."
+"trailer": null,
+"poster": null,
+"overview": null
 },
 {
 "id": "e4f55f569219",
@@ -2372,9 +2372,9 @@
 "Comedy"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=ADK-g921i0M",
-"poster": "https://image.tmdb.org/t/p/w342/z8urEcscCYugJzu5jGwcVdZAGOw.jpg",
-"overview": "Years after he turned his back on his hometown, a burned-out major league ballplayer returns to teach phys ed at his old middle school."
+"trailer": null,
+"poster": null,
+"overview": null
 },
 {
 "id": "fdb1197e220c",
@@ -2786,9 +2786,9 @@
 "Reality"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=WryemOAxuw4",
-"poster": "https://image.tmdb.org/t/p/w342/p2jQNn7fhl9PpjaowmxmdDwTYIl.jpg",
-"overview": "A spectacular battle of the brains quiz show in which 100 contestants stand on 100 squares on a massive game show floor, competing for a whopping $250,000 prize."
+"trailer": null,
+"poster": "https://image.tmdb.org/t/p/w342/jxQf1xJXU45NdkixLlWY2JQcYb.jpg",
+"overview": null
 },
 {
 "id": "c09cfc3f744b",
@@ -3301,9 +3301,9 @@
 "Holiday"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=iLR3gZrU2Xo",
-"poster": "https://image.tmdb.org/t/p/w342/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
-"overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin."
+"trailer": null,
+"poster": "https://image.tmdb.org/t/p/w342/nYfXcRllUWk74YRp3kYSvSn7rwz.jpg",
+"overview": "A remake of the 1946 film It's a Wonderful Life. Kenya Barris is set to write and direct."
 },
 {
 "id": "fb712222207e",
@@ -4034,9 +4034,9 @@
 "Documentary"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=AruOw2UUq8E",
-"poster": "https://image.tmdb.org/t/p/w342/ps5FhW4WQuH1Ure2msdZkH7psqK.jpg",
-"overview": "A pair of cops investigating a drug invasion stumble upon a mysterious bank vault."
+"trailer": "https://www.youtube.com/watch?v=xVjpzd-fsJU",
+"poster": "https://image.tmdb.org/t/p/w342/bBRNwSaXHGV52oL0JmRvF7HIAQ8.jpg",
+"overview": "Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King’s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his."
 },
 {
 "id": "d92f391900b1",
@@ -4353,7 +4353,7 @@
 "Comedy",
 "Drama"
 ],
-"featured": false,
+"featured": true,
 "trailer": "https://www.youtube.com/watch?v=m6ArXts5JPk",
 "poster": "https://image.tmdb.org/t/p/w342/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
 "overview": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself."
@@ -4681,7 +4681,7 @@
 "Sci-Fi",
 "Thriller"
 ],
-"featured": true,
+"featured": false,
 "trailer": "https://www.youtube.com/watch?v=geFtxCSz8xI",
 "poster": "https://image.tmdb.org/t/p/w342/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
 "overview": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years."
@@ -4718,9 +4718,9 @@
 "Comedy"
 ],
 "featured": false,
-"trailer": null,
-"poster": "https://image.tmdb.org/t/p/w342/2Pwz5vgTzn3TWd37L1IjVWkeiSq.jpg",
-"overview": "At 29 years old, carefree Hiroto Ikuta doesn't have a girlfriend, a full-time job, or a plan for the future—and he couldn't be happier. Hiroto's breezy attitude isn't easy for everyone to understand, though. In a world filled with anxiety, confusion, and grief, Hiroto and the people around him are all just doing their best to figure out this thing called life."
+"trailer": "https://www.youtube.com/watch?v=asnBHC6MX7U",
+"poster": "https://image.tmdb.org/t/p/w342/yMPt3an2sV8RxYF79TGbjYFt7fN.jpg",
+"overview": "Hiroto Ikuta, age 29, part-time worker. He has no steady job, no girlfriend, and none of the anxiety about the future that most people have. He is an easygoing free spirit. Simply because of his good nature, Hanae Wada, an elderly neighbor he befriends, gives him her bungalow free of charge. Set in Asagaya, Koenji, and other neighborhoods in Tokyo's Suginami Ward, this gently illuminating story follows changing seasons and unchanging days—a moratorium in a gifted bungalow. Would you like to take a hirayasumi too?"
 },
 {
 "id": "ebf874cf7134",
@@ -4838,9 +4838,9 @@
 "Fantasy"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=O36OsLLomqs",
-"poster": "https://image.tmdb.org/t/p/w342/68cts97TtCXcAlimoAHrHlQUNfn.jpg",
-"overview": "Following Madoka's rewriting of the universe, sacrificing herself and her happy normal days to save all magical girls from the cruel fate that awaited them by wiping witches out of existence, the despair still manifest into creatures known as nightmares. Magical girl Homura Akemi continues to fight alone in the hope that she will be able to see Madoka smile again."
+"trailer": null,
+"poster": null,
+"overview": null
 },
 {
 "id": "d73dd5afb986",
@@ -4888,9 +4888,9 @@
 "Thriller"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=ZiSWa104Kog",
-"poster": "https://image.tmdb.org/t/p/w342/fniHEsTeqHMg41GlCYJxZVgtn7H.jpg",
-"overview": "Cranky but likable L.A. PI Jim Rockford pulls no punches (but takes plenty of them). An ex-con sent to the slammer for a crime he didn't commit, Rockford takes on cases others don't want, aided by his tough old man, his lawyer girlfriend and some shady associates from his past."
+"trailer": "https://www.youtube.com/watch?v=oDIRMsrnAEU",
+"poster": "https://image.tmdb.org/t/p/w342/65aJu6Su1qIqcDc204suFPsrEBQ.jpg",
+"overview": "Newly paroled after doing time for a crime he didn’t commit, James Rockford returns to his life as a private investigator using his charm and wit to solve cases around Los Angeles. It doesn't take long for his quest for legitimacy to land him squarely in the crosshairs of both local police and organized crime."
 },
 {
 "id": "eeffdd8bde77",
@@ -5025,8 +5025,8 @@
 ],
 "featured": false,
 "trailer": "https://www.youtube.com/watch?v=p2dpI0IVHnQ",
-"poster": "https://image.tmdb.org/t/p/w342/jYlMLl2LiBmschGGK2Smo2AqzrZ.jpg",
-"overview": "The mystery surrounding the deaths of Rebecca Zahau and Max Shacknai unfolds in this true-crime series probing the 2011 Spreckels Mansion tragedy."
+"poster": "https://image.tmdb.org/t/p/w342/gvUH2cxXjXzAKPviXr7tHfD4n2N.jpg",
+"overview": "In July 2011, Rebecca Zahau's body was found hanging from the balcony of a mansion in Coronado, California, with her hands and ankles bound and a mysterious message left at the scene. Two days earlier, Max, the six-year-old son of her billionaire boyfriend, Jonah Shacknai, had been seriously injured, and later died, from a fall inside the same house. Authorities ruled Max's fall an accident and Rebecca's death a suicide, but the disturbing circumstances surrounding both tragedies have kept Rebecca’s family fighting for answers the police never gave, and Max's mother, Dina Shacknai, searching for the truth. Was Rebecca's death truly a suicide? Was Max's death an accident? Were the two deaths connected? Over three episodes, the series pieces together the events of that tragic summer, revealing an unsettling story of loss, suspicion, and an unrelenting fight for justice."
 },
 {
 "id": "e1adf932fd59",
@@ -5042,9 +5042,9 @@
 "Thriller"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=LXtAqYEDmOE",
-"poster": "https://image.tmdb.org/t/p/w342/oNoVknqHmkjHxHA3qDPRE04wA8Y.jpg",
-"overview": "Accused of a brutal murder, Kaburagi escapes and goes on the run across Japan. Detective Matanuki pursues him, but after 488 days missing, Kaburagi's true identity and motives remain a mystery."
+"trailer": null,
+"poster": "https://image.tmdb.org/t/p/w342/cTfh0PhRGbg7sfwCKWVCbliH6e8.jpg",
+"overview": null
 },
 {
 "id": "dbede1655343",
@@ -5230,9 +5230,9 @@
 "Drama"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=P_30wFRxlnA",
-"poster": "https://image.tmdb.org/t/p/w342/m1tLlMTCwc6oK6OjWTOI4b32wnA.jpg",
-"overview": "When Mary finds herself at the center of a public scandal and the family faces financial strife, the entire household grapples with the threat of social disgrace. The Crawleys must embrace change as the staff prepares for a new chapter with the next generation leading Downton Abbey into the future."
+"trailer": null,
+"poster": null,
+"overview": null
 },
 {
 "id": "f478527b2b94",
@@ -5315,8 +5315,8 @@
 "genres": [],
 "featured": false,
 "trailer": null,
-"poster": "https://image.tmdb.org/t/p/w342/1HyYdzcL93IbSrjwkDhU8h24J8k.jpg",
-"overview": "By the early 1990s, Tiki bars were nearly extinct, and ceramic drinking vessels known as Tiki mugs were vanishing into thrift stores and swap meets. But in Venice Beach, California, a small group of collectors, artists, and enthusiasts saw something more. Art. Cabali and the Tiki Mug Obsession follows two intertwined stories. It traces the history of Tiki culture through its iconic collectible Tiki mugs, exploring how boutique publishing and a fledgling internet gave rise to a passionate, global community. Second, it tells the story of Fini, an obsessive Tiki mug collector, whose dedication inspired Cabali, a modernist speakeasy Tiki bar in Oro Valley, AZ."
+"poster": null,
+"overview": null
 },
 {
 "id": "ccacee921af3",
@@ -5332,9 +5332,9 @@
 "Action"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=V3YE977cSuU",
-"poster": "https://image.tmdb.org/t/p/w342/34t8WxHn1OcIVpcTxmjYmjX9tE4.jpg",
-"overview": "Join the Baywatch lifeguards on their thrilling adventures filled with beautiful beaches and those iconic red swimsuits."
+"trailer": "https://www.youtube.com/watch?v=-9WoJ3d6WkY",
+"poster": "https://image.tmdb.org/t/p/w342/hUI8AmPxJL7k4f2reMBfENWMyS7.jpg",
+"overview": "Following in the footsteps of his legendary father, Hobie Buchannon serves as a Baywatch Captain, leading new generation of lifeguards to the Southern California coast, where high-stakes rescues collide with attraction, friendship, family and responsibility. But Hobie's world is turned upside down when his daughter Charlie Vale shows up on his doorstep eager to carry on the Buchannon family legacy."
 },
 {
 "id": "d664203ac4d1",
@@ -6019,9 +6019,9 @@
 "Documentary"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=DXiTqKZAr-M",
-"poster": "https://image.tmdb.org/t/p/w342/sMVyuelqutkIntNBqjzZSCqS12k.jpg",
-"overview": "Explore compelling cases that have gone cold for years, chronicling the journeys of the detectives who reopened them. The detectives relive the events of the crimes, reveal new twists and startling revelations, relying on breakthroughs in forensic technology and the influence of social media to help crack these cases."
+"trailer": null,
+"poster": "https://image.tmdb.org/t/p/w342/ehmyF13Wre9bLcOR11BrmNakfc8.jpg",
+"overview": "There are over 100,000 cold cases in America, and only about 1% are ever solved. With recent advancements in technology and the methods used to solve these cases, as well as the unwavering dedication of victims’ families, law enforcement and the public, “Cold Case Files” explores the cases that defied the odds.\n\nEach episode of the Emmy-nominated series examines the twists and turns of one murder case that remained unsolved for years, and the critical element that heated it up, leading to the evidence that finally solved it. Featuring interviews with family members, friends, detectives, and others close to the cases, the refreshed classic series examines all facets of the crime and shines a light on a range of voices and victims."
 },
 {
 "id": "c3de04c0a7e0",
@@ -6036,9 +6036,9 @@
 "Drama"
 ],
 "featured": false,
-"trailer": null,
-"poster": "https://image.tmdb.org/t/p/w342/sWi51smu10GgHpoosCpPaOtXaSk.jpg",
-"overview": "With a lifelong friend, the newly appointed VP of regional distribution at a corrugated box company enters the world of adulthood and responsibility."
+"trailer": "https://www.youtube.com/watch?v=-G4wcGRftr8",
+"poster": "https://image.tmdb.org/t/p/w342/xwZvDrnVEar2KevOZeBBQItCWzM.jpg",
+"overview": "In Dublin, the Casey family's year of holidays and celebrations takes a dark turn when a concussion at a birthday party exposes secrets of infidelity, discontent, and financial troubles."
 },
 {
 "id": "e7252d48cdc1",
@@ -6117,9 +6117,9 @@
 ],
 "genres": [],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=92FXTtLFXFE",
-"poster": "https://image.tmdb.org/t/p/w342/nz1yoLUA4mU3RpzmX6dSRAp72es.jpg",
-"overview": "A former ping pong player tries to make a comeback through the sport of pickleball after a shameful televised loss, hoping to save his family home while confronting his past trauma and a rival player."
+"trailer": null,
+"poster": null,
+"overview": null
 },
 {
 "id": "ea8a2c5ae01f",
@@ -6355,8 +6355,8 @@
 ],
 "featured": false,
 "trailer": null,
-"poster": "https://image.tmdb.org/t/p/w342/ndJNopwRr3YAswtSUpcBk2inHhy.jpg",
-"overview": "Dr. Shindo seems cold, but is a competent surgeon. He is also an ER doctor capable of accurate decisions and treatment, who always tries to see things from the patient’s side. Although once retired from his profession, he one day discovers someone in need of help, who he treats and rushes to the Kohoku Medical University Emergency Center. This incident encourages him to once again work as an ER doctor. Confrontation erupts between female doctor Tamaki, and Shindo, now a just-arrived ER doctor.\n\nWhile this human drama depicts the relationships among doctors and nurses, it appeals emotionally to viewers on the subject of life."
+"poster": null,
+"overview": null
 },
 {
 "id": "e1a34c9c79a2",
@@ -6371,10 +6371,10 @@
 "Comedy",
 "Thriller"
 ],
-"featured": true,
-"trailer": "https://www.youtube.com/watch?v=1J-fCrWcF14",
-"poster": "https://image.tmdb.org/t/p/w342/7lnNSbT90qwtrn1h9TvEkVFMz2P.jpg",
-"overview": "After her successful career in Chicago, Elsbeth Tascioni, an astute but unconventional attorney, utilizes her singular point of view to make unique observations and corner brilliant criminals alongside the NYPD."
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
 },
 {
 "id": "f6b5150a2c3c",
@@ -6424,9 +6424,9 @@
 "Thriller"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=xtAL2x58hns",
-"poster": "https://image.tmdb.org/t/p/w342/5gKKSoD3iezjoL7YqZONjmyAiRA.jpg",
-"overview": "A group of criminals kidnap a teenage ballet dancer, the daughter of a notorious gang leader, in order to obtain a ransom of $50 million, but they discover that she is not just an ordinary girl."
+"trailer": null,
+"poster": "https://image.tmdb.org/t/p/w342/vjGmvLU1qgRH3t90f3pEBBjjesc.jpg",
+"overview": null
 },
 {
 "id": "d9c229106668",
@@ -6540,9 +6540,9 @@
 "Documentary"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=N5aD9ppoQIo",
-"poster": "https://image.tmdb.org/t/p/w342/w9GVlRteCgY103DN8CdFik3HUhO.jpg",
-"overview": "A man stranded in the Arctic is finally about to receive his long awaited rescue. However, after a tragic accident, his opportunity is lost and he must then decide whether to remain in the relative safety of his camp or embark on a deadly trek through the unknown for potential salvation."
+"trailer": null,
+"poster": null,
+"overview": null
 },
 {
 "id": "f4b04cad641b",
@@ -6696,10 +6696,10 @@
 "genres": [
 "Drama"
 ],
-"featured": false,
-"trailer": null,
-"poster": "https://image.tmdb.org/t/p/w342/2eGYyekQjcAXVmcYW1g4keR4plV.jpg",
-"overview": "Thrifty, folksy and cantankerous, Matlock charges a premium for his services but is worth every penny: This renowned attorney, always clothed in his trademark light-gray suit and driving his signature Ford Crown Victoria, has an uncanny knack for finding overlooked clues and exposing murderers in dramatic courtroom scenes."
+"featured": true,
+"trailer": "https://www.youtube.com/watch?v=-StZwoYw2fg",
+"poster": "https://image.tmdb.org/t/p/w342/6kEAVyhalzv4HCAfnLfXUcF3nQZ.jpg",
+"overview": "After achieving success in her younger years, the brilliant septuagenarian Madeline Matlock rejoins the workforce at a prestigious law firm where she uses her unassuming demeanor and wily tactics to win cases and expose corruption from within."
 },
 {
 "id": "f7b65261a089",
@@ -7214,7 +7214,7 @@
 "HBO Max"
 ],
 "genres": [],
-"featured": false,
+"featured": true,
 "trailer": "https://www.youtube.com/watch?v=C0NZa01qTRU",
 "poster": "https://image.tmdb.org/t/p/w342/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
 "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice."
@@ -7287,8 +7287,8 @@
 ],
 "featured": false,
 "trailer": null,
-"poster": null,
-"overview": "The small town of Oberlin, Ohio houses the country’s third-busiest Air Traffic Control Center. When the Federal Government shuts down for 35 days, the town’s citizens face the uncertain prospects of a freezing winter and the increasing potential of an imminent crisis."
+"poster": "https://image.tmdb.org/t/p/w342/t0csG7YzSEOsfsqX6NrXHeLaoWY.jpg",
+"overview": "35 Days is an experimental, stop motion animation about what happens when a coalition of strangers answers the call to locate a missing cat during the pandemic lockdown of 2020."
 },
 {
 "id": "eed42609e7b2",
@@ -7354,7 +7354,7 @@
 "Thriller",
 "Drama"
 ],
-"featured": true,
+"featured": false,
 "trailer": "https://www.youtube.com/watch?v=evIumJkQ8c4",
 "poster": "https://image.tmdb.org/t/p/w342/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
 "overview": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences."
@@ -7421,9 +7421,9 @@
 "Drama"
 ],
 "featured": false,
-"trailer": "https://www.youtube.com/watch?v=4ms2zEv1xH4",
-"poster": "https://image.tmdb.org/t/p/w342/jw172VAlwfYtWNWvhVrXZPW3jGT.jpg",
-"overview": "A struggling writer in 1930s Soviet Moscow finds his life transformed when a mysterious professor arrives with his bizarre entourage, including a wisecracking trickster, a deadly assassin, a vampire maid, and a giant talking black cat, turning the city upside down while exposing the hypocrisy of those in power."
+"trailer": null,
+"poster": null,
+"overview": "A darkly comedic takedown of Soviet society, an audacious revision of the stories of Faust and Pontius Pilate, and a thrilling love story."
 },
 {
 "id": "e40f2bf0f85f",
@@ -7470,8 +7470,8 @@
 "genres": [],
 "featured": false,
 "trailer": null,
-"poster": "https://image.tmdb.org/t/p/w342/xVsAbEERJzKj92ZemhTSiMhVou8.jpg",
-"overview": "After waking up with no memory of how she got home, a spiraling woman desperately tries to reconstruct a lost night, fearing she has single-handedly ruined her entire life in a single evening."
+"poster": null,
+"overview": "A parasitic outbreak hits a Long Island high school in the 1980s, leading to military quarantine. Students infected with an unbearable itch fight each other for survival."
 },
 {
 "id": "cdacc6a19249",
