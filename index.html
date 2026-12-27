@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Release Calendar</title>
+<meta name="description" content="Upcoming movies, series and specials across streaming and theaters.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="wrap top">
+  <div>
+    <p class="brand" id="brand"></p>
+    <h1>Release Calendar</h1>
+    <p class="tagline" id="tagline"></p>
+  </div>
+  <p class="updated" id="updated" role="status"></p>
+</header>
+
+<main class="wrap">
+  <section id="week" aria-labelledby="weekTitle">
+    <h2 id="weekTitle">New this week</h2>
+    <div class="rail" id="rail"></div>
+  </section>
+
+  <section class="controls" aria-label="Filters">
+    <div class="row">
+      <input id="q" type="search" placeholder="Search titles" aria-label="Search titles">
+      <select id="type" aria-label="Type">
+        <option value="">All types</option><option>Movie</option><option>TV Series</option>
+        <option>Documentary</option><option>Special</option><option value="finale">Finales</option>
+      </select>
+      <select id="genre" aria-label="Genre"><option value="">All genres</option></select>
+    </div>
+    <div class="chips" id="platforms" role="group" aria-label="Filter by platform"></div>
+    <div class="row toggles">
+      <label><input type="checkbox" id="mine"> My watchlist (<span id="count">0</span>)</label>
+      <label><input type="checkbox" id="drops"> Show catalog additions</label>
+      <button id="clear" class="link" type="button">Clear filters</button>
+    </div>
+  </section>
+
+  <div class="bar">
+    <div class="seg" role="group" aria-label="View">
+      <button type="button" data-view="calendar">Calendar</button>
+      <button type="button" data-view="list">List</button>
+    </div>
+    <div class="nav" id="nav">
+      <button type="button" id="prev" aria-label="Previous month">‹</button>
+      <h2 id="month" aria-live="polite"></h2>
+      <button type="button" id="next" aria-label="Next month">›</button>
+    </div>
+    <button type="button" id="export" class="ghost">Add watchlist to my calendar</button>
+  </div>
+
+  <div id="view"></div>
+
+  <section id="alerts" class="alerts" hidden>
+    <h2>Email alerts</h2>
+    <p id="alertsText"></p>
+    <form id="alertsForm" method="post" target="_blank">
+      <input type="hidden" name="embed" value="1">
+      <div id="alertTags"></div>
+      <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address">
+      <button type="submit">Sign up</button>
+    </form>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Dates can change. Check the platform before planning around a release.</p>
+  <p id="tmdb" hidden>This product uses the TMDB API but is not endorsed or certified by <a href="https://www.themoviedb.org" rel="noopener">TMDB</a>.</p>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlgTitle"><button type="button" class="close" aria-label="Close">×</button><div id="dlgBody"></div></dialog>
+<script src="config.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3899 @@
+{
+"updatedAt": "2026-12-27T06:03:07Z",
+"releases": [
+{
+"id": "2026-12-26-the-trust",
+"title": "The Trust",
+"date": "2026-12-26",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-26-disney-parks-magical-christmas-day-parad",
+"title": "Disney Parks Magical Christmas Day Parade",
+"date": "2026-12-26",
+"end": null,
+"type": "Special",
+"platforms": [
+"Disney+"
+],
+"genres": [
+"Holiday"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-27-kennedy-center-honors",
+"title": "Kennedy Center Honors",
+"date": "2026-12-27",
+"end": null,
+"type": "Special",
+"platforms": [
+"Paramount+"
+],
+"genres": [
+"Musical"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-27-six-kings-slam",
+"title": "Six Kings Slam",
+"date": "2026-12-27",
+"end": null,
+"type": "Special",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-27-netflix-catalog-additions",
+"title": "Netflix catalog additions",
+"date": "2026-12-27",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-28-dolphins-my-close-encounter",
+"title": "Dolphins: My Close Encounter",
+"date": "2026-12-28",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-28-one-night-in-idaho-catching-a-killer",
+"title": "One Night in Idaho: Catching a Killer",
+"date": "2026-12-28",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Prime Video"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-28-mortal-kombat-ii",
+"title": "Mortal Kombat II",
+"date": "2026-12-28",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Prime Video"
+],
+"genres": [
+"Action",
+"Fantasy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-28-jurassic-world-rebirth",
+"title": "Jurassic World Rebirth",
+"date": "2026-12-28",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Peacock"
+],
+"genres": [
+"Action",
+"Sci-Fi"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-28-cocomelon-s16",
+"title": "CoComelon S16",
+"date": "2026-12-28",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Animation"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-28-netflix-catalog-additions",
+"title": "Netflix catalog additions",
+"date": "2026-12-28",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-28-animal-control-s5-finale",
+"title": "Animal Control S5 (finale)",
+"date": "2026-12-28",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-28-harlan-coben-s-final-twist-s2-finale",
+"title": "Harlan Coben's Final Twist S2 (finale)",
+"date": "2026-12-28",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Paramount+"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-29-high-korea-under-the-influence",
+"title": "High Korea: Under the Influence",
+"date": "2026-12-29",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-29-spider-man-brand-new-day",
+"title": "Spider-Man: Brand New Day",
+"date": "2026-12-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Action",
+"Sci-Fi"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-30-stick-s2-finale",
+"title": "Stick S2 (finale)",
+"date": "2026-12-30",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Apple TV"
+],
+"genres": [
+"Comedy",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-30-the-real-housewives-of-new-york-city-s16",
+"title": "The Real Housewives of New York City S16 (finale)",
+"date": "2026-12-30",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Peacock"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-30-anne-rice-s-mayfair-witches-s3",
+"title": "Anne Rice's Mayfair Witches S3",
+"date": "2026-12-30",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"AMC+"
+],
+"genres": [
+"Fantasy",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-30-the-later-daters-s2",
+"title": "The Later Daters S2",
+"date": "2026-12-30",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-30-too-hot-to-handle-germany-s3",
+"title": "Too Hot to Handle: Germany S3",
+"date": "2026-12-30",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-30-netflix-catalog-additions",
+"title": "Netflix catalog additions",
+"date": "2026-12-30",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-31-the-year-2026",
+"title": "The Year: 2026",
+"date": "2026-12-31",
+"end": null,
+"type": "Special",
+"platforms": [
+"Hulu",
+"Disney+"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-31-mix-tape-finale",
+"title": "Mix Tape (finale)",
+"date": "2026-12-31",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"AMC+"
+],
+"genres": [
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-31-dick-clark-s-new-year-s-rockin-eve-2027",
+"title": "Dick Clark's New Year's Rockin' Eve 2027",
+"date": "2026-12-31",
+"end": null,
+"type": "Special",
+"platforms": [
+"Disney+"
+],
+"genres": [
+"Musical"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-31-wife-swap-the-real-housewives-edition-s2",
+"title": "Wife Swap: The Real Housewives Edition S2",
+"date": "2026-12-31",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Peacock"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-31-the-day",
+"title": "The Day",
+"date": "2026-12-31",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Paramount+"
+],
+"genres": [
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-31-countdown-concert-2026-2027-starto-to-wo",
+"title": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
+"date": "2026-12-31",
+"end": null,
+"type": "Special",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Musical"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-31-netflix-catalog-additions",
+"title": "Netflix catalog additions",
+"date": "2026-12-31",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2026-12-31-hasan-vs-ronny",
+"title": "Hasan VS Ronny",
+"date": "2026-12-31",
+"end": null,
+"type": "Special",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Comedy Special"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-old-dog-new-tricks-s2",
+"title": "Old Dog, New Tricks S2",
+"date": "2027-01-01",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-pendulum",
+"title": "Pendulum",
+"date": "2027-01-01",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-the-twin",
+"title": "The Twin",
+"date": "2027-01-01",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Thriller",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-hirayasumi",
+"title": "Hirayasumi",
+"date": "2027-01-01",
+"end": "2027-01-31",
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Animation",
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-dexter-resurrection-s2-finale",
+"title": "Dexter: Resurrection S2 (finale)",
+"date": "2027-01-01",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Paramount+"
+],
+"genres": [
+"Thriller",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-netflix-catalog-additions",
+"title": "Netflix catalog additions",
+"date": "2027-01-01",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-schindler-s-list",
+"title": "Schindler's List",
+"date": "2027-01-01",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Drama",
+"Bio-Pic"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-too-hot-to-handle-italy-s2",
+"title": "Too Hot to Handle: Italy S2",
+"date": "2027-01-01",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-mark-rober-s-schooled",
+"title": "Mark Rober's SCHOOLED!",
+"date": "2027-01-01",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-blade-runner-2049",
+"title": "Blade Runner 2049",
+"date": "2027-01-01",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Sci-Fi",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-knives-out",
+"title": "Knives Out",
+"date": "2027-01-01",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Thriller",
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-nbc100-the-countdown",
+"title": "NBC100: The Countdown",
+"date": "2027-01-01",
+"end": null,
+"type": "Special",
+"platforms": [
+"Peacock"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-how-to-lose-it-all",
+"title": "How to Lose It All",
+"date": "2027-01-01",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-disney-catalog-additions",
+"title": "Disney+ catalog additions",
+"date": "2027-01-01",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Disney+"
+],
+"genres": [
+"Animation"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-hulu-catalog-additions",
+"title": "Hulu catalog additions",
+"date": "2027-01-01",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Hulu"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-prime-video-catalog-additions",
+"title": "Prime Video catalog additions",
+"date": "2027-01-01",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Prime Video"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-frankenstein-the-reborn-cut",
+"title": "Frankenstein: The Reborn Cut",
+"date": "2027-01-01",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Thriller",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-peacock-catalog-additions",
+"title": "Peacock catalog additions",
+"date": "2027-01-01",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Peacock"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-01-hbo-max-catalog-additions",
+"title": "HBO Max catalog additions",
+"date": "2027-01-01",
+"end": null,
+"type": "Movie",
+"platforms": [
+"HBO Max"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-02-netflix-catalog-additions",
+"title": "Netflix catalog additions",
+"date": "2027-01-02",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Animation"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-02-peacock-nfl-exclusive-week-17",
+"title": "Peacock NFL Exclusive (Week 17)",
+"date": "2027-01-02",
+"end": null,
+"type": "Special",
+"platforms": [
+"Peacock"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-02-puella-magi-madoka-magica-the-movie-rebe",
+"title": "Puella Magi Madoka Magica the Movie: Rebellion",
+"date": "2027-01-02",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Animation",
+"Fantasy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-03-the-rockford-files",
+"title": "The Rockford Files",
+"date": "2027-01-03",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Peacock"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-04-the-countess-of-monte-cristo",
+"title": "The Countess of Monte Cristo",
+"date": "2027-01-04",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-05-netflix-catalog-additions",
+"title": "Netflix catalog additions",
+"date": "2027-01-05",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-05-culinary-class-wars-s3",
+"title": "Culinary Class Wars S3",
+"date": "2027-01-05",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-05-preppy-murder",
+"title": "Preppy Murder",
+"date": "2027-01-05",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-just-the-two-of-us",
+"title": "Just the Two of Us",
+"date": "2027-01-06",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-will-trent-s5",
+"title": "Will Trent S5",
+"date": "2027-01-06",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-bride-of-the-barrier-master",
+"title": "Bride of the Barrier Master",
+"date": "2027-01-06",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Animation",
+"Fantasy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-the-wanted-man",
+"title": "The Wanted Man",
+"date": "2027-01-06",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Apple TV"
+],
+"genres": [
+"Thriller",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-high-potential-s3",
+"title": "High Potential S3",
+"date": "2027-01-06",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-surviving-a-scandal",
+"title": "Surviving a Scandal",
+"date": "2027-01-06",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-stacks-of-cash",
+"title": "Stacks of Cash",
+"date": "2027-01-06",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Paramount+"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-netflix-catalog-additions",
+"title": "Netflix catalog additions",
+"date": "2027-01-06",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-tainted",
+"title": "Tainted",
+"date": "2027-01-06",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-the-body-at-the-mansion",
+"title": "The Body at the Mansion",
+"date": "2027-01-06",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-faceless",
+"title": "Faceless",
+"date": "2027-01-06",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Action",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-everybody-needs-a-getaway-car-s1",
+"title": "Everybody Needs a Getaway Car S1",
+"date": "2027-01-06",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Comedy",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-the-war-between-the-land-and-the-sea-s1",
+"title": "The War Between the Land and the Sea S1",
+"date": "2027-01-06",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Disney+"
+],
+"genres": [
+"Sci-Fi",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-portraits-of-delusion-s1",
+"title": "Portraits of Delusion S1",
+"date": "2027-01-06",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Fantasy",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-06-you-deserve-each-other",
+"title": "You Deserve Each Other",
+"date": "2027-01-06",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Prime Video"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-07-cabali-and-the-tiki-mug-obsession",
+"title": "Cabali and the Tiki Mug Obsession",
+"date": "2027-01-07",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-07-the-pitt-s3",
+"title": "The Pitt S3",
+"date": "2027-01-07",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"HBO Max"
+],
+"genres": [
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-07-baywatch",
+"title": "Baywatch",
+"date": "2027-01-07",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Drama",
+"Action"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-07-pan-s-labyrinth",
+"title": "Pan's Labyrinth",
+"date": "2027-01-07",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Fantasy",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-07-the-rookie-north",
+"title": "The Rookie: North",
+"date": "2027-01-07",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Drama",
+"Action"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-07-the-rookie-s9",
+"title": "The Rookie S9",
+"date": "2027-01-07",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Drama",
+"Action"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-07-shifting-gears-s3",
+"title": "Shifting Gears S3",
+"date": "2027-01-07",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-07-poser",
+"title": "Poser",
+"date": "2027-01-07",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Thriller",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-07-canada-shore-s2",
+"title": "Canada Shore S2",
+"date": "2027-01-07",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Paramount+"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-07-dubai-bling-s4",
+"title": "Dubai Bling S4",
+"date": "2027-01-07",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-07-the-masked-singer-s15",
+"title": "The Masked Singer S15",
+"date": "2027-01-07",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-07-downton-abbey-the-grand-finale",
+"title": "Downton Abbey: The Grand Finale",
+"date": "2027-01-07",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Peacock"
+],
+"genres": [
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-cloud-girl",
+"title": "Cloud Girl",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-the-liberation",
+"title": "The Liberation",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-everybody-digs-bill-evans",
+"title": "Everybody Digs Bill Evans",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-ugly-cry",
+"title": "Ugly Cry",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-hurricanna",
+"title": "Hurricanna",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-vampires-2-evil-ever-after",
+"title": "Vampires 2: Evil Ever After",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-rehearsals-for-a-revolution",
+"title": "Rehearsals for a Revolution",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-light-pillar",
+"title": "Light Pillar",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-blood-behind-us",
+"title": "Blood Behind Us",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-billy-knight",
+"title": "Billy Knight",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-power-trip",
+"title": "Power Trip",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-dad-s-house",
+"title": "Dad's House",
+"date": "2027-01-08",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Animation",
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-kaleb-off-the-farm",
+"title": "Kaleb Off the Farm",
+"date": "2027-01-08",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Prime Video"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-it-s-florida-man-s3-finale",
+"title": "It's Florida, Man S3 (finale)",
+"date": "2027-01-08",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"HBO Max"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-the-deb",
+"title": "The Deb",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Peacock"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-ink",
+"title": "INK",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-08-metropolis",
+"title": "Metropolis",
+"date": "2027-01-08",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Sci-Fi"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-09-nfl-week-18-game-2027",
+"title": "NFL Week 18 Game 2027",
+"date": "2027-01-09",
+"end": null,
+"type": "Special",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-09-the-fable-s2",
+"title": "The Fable S2",
+"date": "2027-01-09",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-10-netflix-catalog-additions",
+"title": "Netflix catalog additions",
+"date": "2027-01-10",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-10-84th-golden-globes",
+"title": "84th Golden Globes",
+"date": "2027-01-10",
+"end": null,
+"type": "Special",
+"platforms": [
+"Paramount+"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-10-bosch-start-of-watch",
+"title": "Bosch: Start of Watch",
+"date": "2027-01-10",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"MGM+"
+],
+"genres": [
+"Thriller",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-11-stevie-wonder-a-dream-the-making-of-mlk-",
+"title": "Stevie Wonder & A Dream: The Making of MLK Day",
+"date": "2027-01-11",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Documentary",
+"Musical"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-12-jon-rudnitsky-special-boy",
+"title": "Jon Rudnitsky: Special Boy",
+"date": "2027-01-12",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-12-the-walking-dead-world-beyond",
+"title": "The Walking Dead: World Beyond",
+"date": "2027-01-12",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Thriller",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-13-the-spot",
+"title": "The Spot",
+"date": "2027-01-13",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-13-your-friendly-neighborhood-spider-man-s2",
+"title": "Your Friendly Neighborhood Spider-Man S2",
+"date": "2027-01-13",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Disney+"
+],
+"genres": [
+"Animation",
+"Action"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-13-fallout-shelter-the-experiment",
+"title": "Fallout Shelter: The Experiment",
+"date": "2027-01-13",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Prime Video"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-13-criminal",
+"title": "Criminal",
+"date": "2027-01-13",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Prime Video"
+],
+"genres": [
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-13-mat-franco-magic-reinvented",
+"title": "Mat Franco: Magic Reinvented",
+"date": "2027-01-13",
+"end": null,
+"type": "Special",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Comedy Special"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-13-beast-games-s3-finale",
+"title": "Beast Games S3 (finale)",
+"date": "2027-01-13",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Prime Video"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-14-3-body-problem-s2",
+"title": "3 Body Problem S2",
+"date": "2027-01-14",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Sci-Fi",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-14-grown-ups",
+"title": "Grown Ups",
+"date": "2027-01-14",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-14-the-traitors-s5",
+"title": "The Traitors S5",
+"date": "2027-01-14",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Peacock"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-14-cold-case-files-s4",
+"title": "Cold Case Files S4",
+"date": "2027-01-14",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-14-strings-that-bind",
+"title": "Strings That Bind",
+"date": "2027-01-14",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-14-al-michaels-was-there",
+"title": "Al Michaels Was There",
+"date": "2027-01-14",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Prime Video"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-14-nobody-2",
+"title": "Nobody 2",
+"date": "2027-01-14",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Peacock"
+],
+"genres": [
+"Action",
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-14-the-palladino-files-with-ronan-farrow",
+"title": "The Palladino Files With Ronan Farrow",
+"date": "2027-01-14",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"HBO Max"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-children-of-blood-and-bone",
+"title": "Children of Blood and Bone",
+"date": "2027-01-15",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Fantasy",
+"Action"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-river",
+"title": "River",
+"date": "2027-01-15",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-fing",
+"title": "Fing!",
+"date": "2027-01-15",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-mayor-of-kingstown-s5",
+"title": "Mayor of Kingstown S5",
+"date": "2027-01-15",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Paramount+"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-the-beekeeper-2",
+"title": "The Beekeeper 2",
+"date": "2027-01-15",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Action",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-bunker",
+"title": "Bunker",
+"date": "2027-01-15",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-the-take",
+"title": "The Take",
+"date": "2027-01-15",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Thriller",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-what-s-your-plot-twist-with-harlan-coben",
+"title": "What's Your Plot Twist? with Harlan Coben",
+"date": "2027-01-15",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-the-take-2",
+"title": "The Take",
+"date": "2027-01-15",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-pickleheads",
+"title": "Pickleheads",
+"date": "2027-01-15",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-american-dollhouse",
+"title": "American Dollhouse",
+"date": "2027-01-15",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-the-red-hangar",
+"title": "The Red Hangar",
+"date": "2027-01-15",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-good-trip",
+"title": "Good Trip",
+"date": "2027-01-15",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-netflix-catalog-additions",
+"title": "Netflix catalog additions",
+"date": "2027-01-15",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-15-painter",
+"title": "Painter",
+"date": "2027-01-15",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Action",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-16-puella-magi-madoka-magica-the-movie-walp",
+"title": "Puella Magi Madoka Magica the Movie: Walpurgisnacht Rising",
+"date": "2027-01-16",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Animation",
+"Fantasy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-16-my-ghostly-running-mate",
+"title": "My Ghostly Running Mate",
+"date": "2027-01-16",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-18-sakamoto-days-s2",
+"title": "Sakamoto Days S2",
+"date": "2027-01-18",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Animation",
+"Action"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-18-elsbeth",
+"title": "Elsbeth",
+"date": "2027-01-18",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Comedy",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-18-emergency-room-24-hours-s6",
+"title": "Emergency Room 24 Hours S6",
+"date": "2027-01-18",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-19-blue-eye-samurai-s2",
+"title": "Blue Eye Samurai S2",
+"date": "2027-01-19",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Animation",
+"Action"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-19-renoir-love",
+"title": "Renoir & Love",
+"date": "2027-01-19",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-19-ms-pat-matriarch",
+"title": "Ms. Pat: Matriarch",
+"date": "2027-01-19",
+"end": null,
+"type": "Special",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Comedy Special"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-19-the-lion-queen",
+"title": "The Lion Queen",
+"date": "2027-01-19",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"HBO Max"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-19-abigail",
+"title": "Abigail",
+"date": "2027-01-19",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Peacock"
+],
+"genres": [
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-20-ahsoka-s2",
+"title": "Ahsoka S2",
+"date": "2027-01-20",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Disney+"
+],
+"genres": [
+"Sci-Fi",
+"Action"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-20-bloodaxe",
+"title": "Bloodaxe",
+"date": "2027-01-20",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Prime Video"
+],
+"genres": [
+"Drama",
+"Action"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-20-in-a-whisper",
+"title": "In a Whisper",
+"date": "2027-01-20",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-20-arctic",
+"title": "Arctic",
+"date": "2027-01-20",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-20-the-stranger-in-my-bed",
+"title": "The Stranger in My Bed",
+"date": "2027-01-20",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-20-the-ms-pat-show-s6",
+"title": "The Ms. Pat Show S6",
+"date": "2027-01-20",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Paramount+"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-21-ginny-georgia-s4",
+"title": "Ginny & Georgia S4",
+"date": "2027-01-21",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Drama",
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-21-matlock-s3",
+"title": "Matlock S3",
+"date": "2027-01-21",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Paramount+"
+],
+"genres": [
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-21-from-neet-to-peak",
+"title": "From NEET to Peak",
+"date": "2027-01-21",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-21-ringu-ju-on-the-grudge",
+"title": "Ringu & Ju-On: The Grudge",
+"date": "2027-01-21",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-21-ghosts-s6",
+"title": "Ghosts S6",
+"date": "2027-01-21",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Paramount+"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-21-scammers",
+"title": "Scammers",
+"date": "2027-01-21",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-21-ringu-ju-on-the-grudge-2",
+"title": "Ringu & Ju-On: The Grudge",
+"date": "2027-01-21",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-21-the-real-finding-nemo-s1",
+"title": "The Real Finding Nemo S1",
+"date": "2027-01-21",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Hulu",
+"Disney+"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-21-the-bad-guys-2",
+"title": "The Bad Guys 2",
+"date": "2027-01-21",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Peacock"
+],
+"genres": [
+"Animation",
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-21-love-thy-nader-s2",
+"title": "Love Thy Nader S2",
+"date": "2027-01-21",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-animal-friends",
+"title": "Animal Friends",
+"date": "2027-01-22",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Comedy",
+"Animation"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-the-third-parent",
+"title": "The Third Parent",
+"date": "2027-01-22",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-the-palace-of-secrets",
+"title": "The Palace of Secrets",
+"date": "2027-01-22",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-air-bud-returns",
+"title": "Air Bud Returns",
+"date": "2027-01-22",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-lords-of-war",
+"title": "Lords of War",
+"date": "2027-01-22",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Action",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-tangles",
+"title": "Tangles",
+"date": "2027-01-22",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-yellowjackets-s4-finale",
+"title": "Yellowjackets S4 (finale)",
+"date": "2027-01-22",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Paramount+"
+],
+"genres": [
+"Thriller",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-neuromancer",
+"title": "Neuromancer",
+"date": "2027-01-22",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Apple TV"
+],
+"genres": [
+"Sci-Fi",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-the-great-tinder-revenge",
+"title": "The Great Tinder Revenge",
+"date": "2027-01-22",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-gods-don-t-give-gifts",
+"title": "Gods Don't Give Gifts",
+"date": "2027-01-22",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-relentless",
+"title": "Relentless",
+"date": "2027-01-22",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-our-fault-london",
+"title": "Our Fault: London",
+"date": "2027-01-22",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Prime Video"
+],
+"genres": [
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-imposters",
+"title": "Imposters",
+"date": "2027-01-22",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-22-the-panic",
+"title": "The Panic",
+"date": "2027-01-22",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-25-netflix-catalog-additions",
+"title": "Netflix catalog additions",
+"date": "2027-01-25",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-25-common-side-effects-s2",
+"title": "Common Side Effects S2",
+"date": "2027-01-25",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"HBO Max"
+],
+"genres": [
+"Animation"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-25-jackass-best-and-last",
+"title": "Jackass: Best and Last",
+"date": "2027-01-25",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Prime Video"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-26-ncis-sydney-s4",
+"title": "NCIS: Sydney S4",
+"date": "2027-01-26",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Paramount+"
+],
+"genres": [
+"Thriller",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-26-only-murders-in-the-building-s6-finale",
+"title": "Only Murders in the Building S6 (finale)",
+"date": "2027-01-26",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Hulu"
+],
+"genres": [
+"Comedy",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-27-she-s-fine",
+"title": "She's Fine",
+"date": "2027-01-27",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Apple TV"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-27-blood-coast-s3",
+"title": "Blood Coast S3",
+"date": "2027-01-27",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Thriller",
+"Action"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-27-the-walking-dead-the-ones-who-live",
+"title": "The Walking Dead: The Ones Who Live",
+"date": "2027-01-27",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-27-squid-game-the-vip-challenge",
+"title": "Squid Game: The VIP Challenge",
+"date": "2027-01-27",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Reality"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-27-turn-of-fate",
+"title": "Turn of Fate",
+"date": "2027-01-27",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-28-unbroken-the-untold-story-of-shen-yun",
+"title": "Unbroken: The Untold Story of Shen Yun",
+"date": "2027-01-28",
+"end": null,
+"type": "Documentary",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Documentary"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-28-free-bert-s2",
+"title": "Free Bert S2",
+"date": "2027-01-28",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-28-love-chaos",
+"title": "Love & Chaos",
+"date": "2027-01-28",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-the-rescue",
+"title": "The Rescue",
+"date": "2027-01-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-the-prestige",
+"title": "The Prestige",
+"date": "2027-01-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Thriller",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-nika-madison",
+"title": "Nika & Madison",
+"date": "2027-01-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-drag",
+"title": "Drag",
+"date": "2027-01-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-maserati-the-brothers",
+"title": "Maserati: The Brothers",
+"date": "2027-01-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Bio-Pic",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-the-master-and-margarita",
+"title": "The Master and Margarita",
+"date": "2027-01-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Fantasy",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-witch-on-the-holy-night",
+"title": "Witch on the Holy Night",
+"date": "2027-01-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Animation",
+"Fantasy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-slayground",
+"title": "Slayground",
+"date": "2027-01-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-just-picture-it",
+"title": "Just Picture It",
+"date": "2027-01-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Comedy",
+"Fantasy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-35-days",
+"title": "35 Days",
+"date": "2027-01-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-freshmen",
+"title": "Freshmen",
+"date": "2027-01-29",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-love-is-a-dangerous-thing",
+"title": "Love Is a Dangerous Thing",
+"date": "2027-01-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-dragon-striker-s2",
+"title": "Dragon Striker S2",
+"date": "2027-01-29",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Disney+"
+],
+"genres": [
+"Animation",
+"Fantasy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-visitation",
+"title": "Visitation",
+"date": "2027-01-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-primetime",
+"title": "Primetime",
+"date": "2027-01-29",
+"end": null,
+"type": "Movie",
+"platforms": [
+"HBO Max"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-01-29-frisco-king-finale",
+"title": "Frisco King (finale)",
+"date": "2027-01-29",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Paramount+"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-05-karoshi",
+"title": "Karoshi",
+"date": "2027-02-05",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-05-lice",
+"title": "Lice",
+"date": "2027-02-05",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-05-trial-of-hein",
+"title": "Trial of Hein",
+"date": "2027-02-05",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-05-remain",
+"title": "Remain",
+"date": "2027-02-05",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Thriller",
+"Drama"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-05-the-comeback-king",
+"title": "The Comeback King",
+"date": "2027-02-05",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-05-ice-age-boiling-point",
+"title": "Ice Age: Boiling Point",
+"date": "2027-02-05",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Animation",
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-07-embassy",
+"title": "Embassy",
+"date": "2027-02-07",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"MGM+"
+],
+"genres": [
+"Thriller",
+"Action"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-07-kristina-kuzmi-hope-humor",
+"title": "Kristina Kuzmič: Hope & Humor",
+"date": "2027-02-07",
+"end": null,
+"type": "Special",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-07-69th-grammy-awards",
+"title": "69th Grammy Awards",
+"date": "2027-02-07",
+"end": null,
+"type": "Special",
+"platforms": [
+"Disney+",
+"Hulu"
+],
+"genres": [
+"Musical"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-09-sunset-p-i",
+"title": "Sunset P.I.",
+"date": "2027-02-09",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Peacock"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-10-wishful-thinking",
+"title": "Wishful Thinking",
+"date": "2027-02-10",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-10-prodigies",
+"title": "Prodigies",
+"date": "2027-02-10",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Apple TV"
+],
+"genres": [
+"Comedy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-11-the-lincoln-lawyer-s5-final-season",
+"title": "The Lincoln Lawyer S5 (final season)",
+"date": "2027-02-11",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Netflix"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-12-narnia-greta-gerwig",
+"title": "Narnia (Greta Gerwig)",
+"date": "2027-02-12",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Fantasy"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-12-wife-dog",
+"title": "Wife & Dog",
+"date": "2027-02-12",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-12-in-a-violent-nature-2",
+"title": "In a Violent Nature 2",
+"date": "2027-02-12",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-12-everytime",
+"title": "Everytime",
+"date": "2027-02-12",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-12-that-s-her",
+"title": "That's Her",
+"date": "2027-02-12",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-14-super-bowl-lxi",
+"title": "Super Bowl LXI",
+"date": "2027-02-14",
+"end": null,
+"type": "Special",
+"platforms": [
+"Disney+"
+],
+"genres": [
+"Holiday"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-19-star-wars-a-new-hope",
+"title": "Star Wars: A New Hope",
+"date": "2027-02-19",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Sci-Fi",
+"Action"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-19-cocomelon-the-movie",
+"title": "CoComelon: The Movie",
+"date": "2027-02-19",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [
+"Animation"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-19-run-amok",
+"title": "Run Amok",
+"date": "2027-02-19",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-19-four-down",
+"title": "Four Down",
+"date": "2027-02-19",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-19-corpus",
+"title": "Corpus",
+"date": "2027-02-19",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-19-babies",
+"title": "Babies",
+"date": "2027-02-19",
+"end": null,
+"type": "Movie",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-19-2027-oscar-nominated-shorts",
+"title": "2027 Oscar-Nominated Shorts",
+"date": "2027-02-19",
+"end": null,
+"type": "Special",
+"platforms": [
+"Theaters"
+],
+"genres": [],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+},
+{
+"id": "2027-02-19-presumed-innocent-s2",
+"title": "Presumed Innocent S2",
+"date": "2027-02-19",
+"end": null,
+"type": "TV Series",
+"platforms": [
+"Apple TV"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"featured": false,
+"trailer": null,
+"poster": null,
+"overview": null
+}
+]
+}
